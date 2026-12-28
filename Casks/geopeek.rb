@@ -1,6 +1,6 @@
 cask "geopeek" do
-  version "1.0.0"
-  sha256 "5eb51ca851e7d0e7f7db1d6b0f6dc2e6eac524ee076dbd37659940bc4650cf93"
+  version "1.0.1"
+  sha256 "2cd895147a27e43d5eeb37b4d7e9dcee8f0f5e8e49c1b20f8c76f7422904167f"
 
   url "https://github.com/serifsadi/geopeek/releases/download/v#{version}/GeoPeek-#{version}.dmg"
   name "GeoPeek"
